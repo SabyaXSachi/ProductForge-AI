@@ -1,0 +1,50 @@
+# --- ProductForge AI ---
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+
+# Environment / secrets
+.env
+.env.local
+backend/.env
+*.key
+
+# Databases
+*.db
+*.sqlite
+*.sqlite3
+data/*.db
+data/*.sqlite*
+
+# Generated user content (keep folder structure)
+data/uploads/*
+data/processed/*
+data/generated/*
+data/exports/*
+!data/uploads/.gitkeep
+!data/processed/.gitkeep
+!data/generated/.gitkeep
+!data/exports/.gitkeep
+
+# Logs
+*.log
+logs/
+
+# Node / frontend
+node_modules/
+dist/
+.vite/
+coverage/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
