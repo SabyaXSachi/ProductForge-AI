@@ -3,9 +3,14 @@ from __future__ import annotations
 
 from contextlib import asynccontextmanager
 
+from dotenv import load_dotenv
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.staticfiles import StaticFiles
+
+# Load project .env into os.environ so provider API keys (e.g. REPLICATE_API_TOKEN)
+# declared there are resolvable via os.environ.get. Already-exported shell vars win.
+load_dotenv(override=False)
 
 import app.models  # noqa: F401  (register all models on Base.metadata)
 from app.api import (
