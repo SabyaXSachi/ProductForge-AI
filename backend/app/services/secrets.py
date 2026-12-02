@@ -28,6 +28,8 @@ _ENV_VARS = {
     "replicate": "REPLICATE_API_TOKEN",
     "fal": "FAL_KEY",
     "stability": "STABILITY_API_KEY",
+    "clipdrop": "CLIPDROP_API_KEY",
+    "lightx": "LIGHTX_API_KEY",
     "openai": "OPENAI_API_KEY",
     "gemini": "GEMINI_API_KEY",
     "mock": "MOCK_API_KEY",

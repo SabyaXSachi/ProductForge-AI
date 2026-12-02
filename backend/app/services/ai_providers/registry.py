@@ -9,8 +9,10 @@ from __future__ import annotations
 from app.core.config import Settings
 from app.core.errors import NotFoundError
 from app.services.ai_providers.base import ImageGenerationProvider
+from app.services.ai_providers.clipdrop import ClipdropProvider
 from app.services.ai_providers.falai import FalProvider
 from app.services.ai_providers.gemini import GeminiProvider
+from app.services.ai_providers.lightx import LightXProvider
 from app.services.ai_providers.openai_adapter import OpenAIProvider
 from app.services.ai_providers.replicate import ReplicateProvider
 from app.services.ai_providers.stability import StabilityProvider
@@ -19,6 +21,8 @@ ALL_PROVIDERS: list[type[ImageGenerationProvider]] = [
     ReplicateProvider,
     FalProvider,
     StabilityProvider,
+    ClipdropProvider,
+    LightXProvider,
     OpenAIProvider,
     GeminiProvider,
 ]
